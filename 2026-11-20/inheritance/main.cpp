@@ -21,6 +21,11 @@ public:
     {
         x_ = x;
     }
+    int get_y() const
+    {
+        std::cout << "P::get_y()\n";
+        return 42;
+    }
 private:
     int x_;
 };
@@ -50,6 +55,11 @@ int main()
               << ", "
               << "c.y_:" << c.get_y()
               << '\n';
+    int i = c.P::get_y();
 
+    P p0;
+    C c0;
+    //p0 = c0;
+    c0 = p0;
     return 0;
 }
